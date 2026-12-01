@@ -4,8 +4,13 @@
   "version": "v1.21.44-0",
   "commit_sha": "1bbd7a6b19d47ad1873dd4d81827348d45c58fd7",
   "url": "https://github.com/Blockception/action-minecraft-bedrock-diagnose",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/Blockception/action-minecraft-bedrock-diagnose/v1.21.44-0/sha256-c9a909514e71c69d92966611a49b8f7f3bc5c04a9848b905abc24cd904a9ef2e.tar.gz",
+    "sha256": "c9a909514e71c69d92966611a49b8f7f3bc5c04a9848b905abc24cd904a9ef2e",
+    "size_bytes": 217882
+  }
 }
